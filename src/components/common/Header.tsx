@@ -8,7 +8,7 @@ const APPLICATION_URL = 'https://forms.gle/fDiLo3HFRZCsNpYz6';
 const navItems = [
   { label: 'About us', href: '#about' },
   { label: 'Our Mission', href: '#mission' },
-  { label: 'Our Structure', href: '#team' },
+  { label: 'Our Structure', href: '/structure' },
   { label: 'Visits', href: '#visits' },
   { label: 'Sponsors', href: '#sponsors' },
   { label: 'Join Us', href: '#join' },
@@ -84,12 +84,22 @@ const Header: React.FC = () => {
 
         <nav className="desktop-nav" aria-label="Primary navigation">
           {navItems.map((item) => {
-            const section = item.href.slice(1);
+            const section = item.href.startsWith('#') ? item.href.slice(1) : '';
+            const itemHref = item.href.startsWith('/')
+              ? item.href
+              : location.pathname === '/'
+                ? item.href
+                : '/' + item.href;
             return (
               <a
                 key={item.href}
-                className={activeSection === section ? 'is-active' : ''}
-                href={location.pathname === '/' ? item.href : '/' + item.href}
+                className={
+                  (item.href === '/structure' && location.pathname === '/structure') ||
+                  (section && activeSection === section)
+                    ? 'is-active'
+                    : ''
+                }
+                href={itemHref}
               >
                 {item.label}
               </a>
@@ -152,12 +162,22 @@ const Header: React.FC = () => {
               </div>
               <nav className="mobile-nav" aria-label="Mobile primary navigation">
                 {navItems.map((item, index) => {
-                  const section = item.href.slice(1);
+                  const section = item.href.startsWith('#') ? item.href.slice(1) : '';
+                  const itemHref = item.href.startsWith('/')
+                    ? item.href
+                    : location.pathname === '/'
+                      ? item.href
+                      : '/' + item.href;
                   return (
                     <a
                       key={item.href}
-                      className={activeSection === section ? 'is-active' : ''}
-                      href={location.pathname === '/' ? item.href : '/' + item.href}
+                      className={
+                        (item.href === '/structure' && location.pathname === '/structure') ||
+                        (section && activeSection === section)
+                          ? 'is-active'
+                          : ''
+                      }
+                      href={itemHref}
                       onClick={closeMenu}
                     >
                       <span>0{index + 1}</span>
