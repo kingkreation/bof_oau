@@ -36,13 +36,18 @@ const team: TeamMember[] = [
   },
   {
     name: 'Shukurat Azeez',
-    role: 'Vice President, Operations',
+    role: 'Head, People & Culture',
     image: '/images/shukurat-azeez.png',
   },
   {
     name: 'Jumoke Akande',
-    role: 'Head, Management Consulting',
-    image: '/images/img_ellipse_1_1.jpg',
+    role: 'Head, Advisory & Governance',
+    image: '/images/jumoke-akande.png',
+  },
+  {
+    name: 'Bridget Akinroluyo',
+    role: 'Head, Public Engagements',
+    image: '/images/bridget-akinroluyo.png',
   },
   {
     name: 'Enoch Eyiaro',
@@ -56,7 +61,7 @@ const team: TeamMember[] = [
   },
   {
     name: 'Samuel Adewoyin',
-    role: 'Head of Energy & Infrastructure',
+    role: 'Head, Financial Operations',
     image: '/images/samuel-adewoyin.png',
   },
   {
