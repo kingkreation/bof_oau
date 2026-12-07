@@ -25,9 +25,9 @@ const team: TeamMember[] = [
     image: '/images/img_ellipse_1_108x108.jpg',
   },
   {
-    name: 'Adekunle Okunniyi',
-    role: 'Head, Investment Banking & Alternative Investments',
-    image: '/images/img_ellipse_2_108x108.jpg',
+    name: 'Adekunle Okuniyi',
+    role: 'Head, Investment Banking',
+    image: '/images/adekunle-okuniyi.png',
   },
   {
     name: 'Eniola Oyebode',
@@ -36,28 +36,58 @@ const team: TeamMember[] = [
   },
   {
     name: 'Shukurat Azeez',
-    role: 'Head, Financial Operations',
-    image: '/images/img_ellipse_4_108x108.jpg',
+    role: 'Head, People & Culture',
+    image: '/images/shukurat-azeez.png',
   },
   {
     name: 'Jumoke Akande',
-    role: 'Head, Management Consulting',
-    image: '/images/img_ellipse_1_1.jpg',
+    role: 'Head, Advisory & Governance',
+    image: '/images/jumoke-akande.png',
+  },
+  {
+    name: 'Bridget Akinroluyo',
+    role: 'Head, Public Engagements',
+    image: '/images/bridget-akinroluyo.png',
   },
   {
     name: 'Enoch Eyiaro',
-    role: 'Head, Research & Academics',
-    image: '/images/img_ellipse_2_1.jpg',
+    role: 'Vice President, Research',
+    image: '/images/enoch-eyiaro.png',
+  },
+  {
+    name: 'Adekiitan Adelowo',
+    role: 'Head, Research',
+    image: '/images/adekiitan-adelowo.png',
+  },
+  {
+    name: 'Samuel Adewoyin',
+    role: 'Head, Financial Operations',
+    image: '/images/samuel-adewoyin.png',
+  },
+  {
+    name: 'Teminioluwa Adekoya',
+    role: 'Head, Financial Technology',
+    image: '/images/teminioluwa-adekoya.png',
+  },
+  {
+    name: 'Adesewa Samuel',
+    role: 'Head, Programs & Events',
+    image: '/images/adesewa-samuel.png',
   },
   {
     name: 'Simeon Olalude',
-    role: 'Head, Public Engagements',
-    image: '/images/img_ellipse_3_1.jpg',
+    role: 'Head, Alternative Investments',
+    image: '/images/simeon-olalude.png',
   },
   {
     name: 'Roqeeb Sorunke',
-    role: 'Head, Sales & Trading',
-    image: '/images/img_ellipse_4_92x86.jpg',
+    role: 'Head, Corporate Strategy & Branding',
+    image: '/images/roqeeb-sorunke.png',
+  },
+  {
+    name: 'Aishat Iyowun',
+    role: 'Head, Securities & Trading',
+    image: '/images/aishat-iyowun.png',
   },
   { name: 'Faith Adeniji', role: 'Head, Program & Event', image: '/images/img_ellipse_4_1.jpg' },
 ];
@@ -131,8 +161,8 @@ const TeamSection: React.FC = () => {
         <div className="team-featured">
           <Reveal className="team-featured__portrait">
             <img
-              src="/images/img_ellipse_1.jpg"
-              alt="Esther Mac-Sanddy, President & CEO of BOF OAU"
+              src="/images/abdulquadri-fasasi.png"
+              alt="Abdulquadri Fasasi, President & CEO of BOF OAU"
               width="520"
               height="650"
               loading="lazy"
@@ -141,7 +171,7 @@ const TeamSection: React.FC = () => {
           </Reveal>
           <Reveal className="team-featured__copy" delay={0.08}>
             <span className="card-eyebrow">Featured leader</span>
-            <h3>Esther Mac-Sanddy</h3>
+            <h3>Abdulquadri Fasasi</h3>
             <p className="team-featured__role">President &amp; CEO</p>
             <p>
               Leading with the conviction that the strongest finance professionals are also
