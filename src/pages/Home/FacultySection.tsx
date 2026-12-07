@@ -6,11 +6,6 @@ import SectionHeading from '../../components/home/SectionHeading';
 
 const advisers = [
   {
-    name: 'Prof. R.O. Salawu',
-    role: 'Strategic Development & Industry Partnerships',
-    image: '/images/img_ellipse_2_2.png',
-  },
-  {
     name: 'Dr. J. Monday',
     role: 'Student Development & Curriculum Alignment',
     image: '/images/img_ellipse_2_3.png',
