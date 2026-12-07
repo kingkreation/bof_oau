@@ -70,6 +70,11 @@ const team: TeamMember[] = [
     image: '/images/teminioluwa-adekoya.png',
   },
   {
+    name: 'Adesewa Samuel',
+    role: 'Head, Programs & Events',
+    image: '/images/adesewa-samuel.png',
+  },
+  {
     name: 'Simeon Olalude',
     role: 'Head, Alternative Investments',
     image: '/images/simeon-olalude.png',
