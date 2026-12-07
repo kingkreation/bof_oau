@@ -12,27 +12,15 @@ interface TeamMember {
 }
 
 const team: TeamMember[] = [
-  { name: 'Adurasanmi David', role: 'VP, Research', image: '/images/img_ellipse_2.jpg' },
-  { name: 'Deborah Okesanjo', role: 'VP, Operations', image: '/images/img_ellipse_3.jpg' },
   {
     name: 'Abdulquadri Fasasi',
-    role: 'Head, Corporate Strategy & Branding',
-    image: '/images/img_ellipse_4.jpg',
-  },
-  {
-    name: 'Favour Abanum',
-    role: 'Head, Financial Technology',
-    image: '/images/img_ellipse_1_108x108.jpg',
+    role: 'President & CEO',
+    image: '/images/abdulquadri-fasasi.png',
   },
   {
     name: 'Adekunle Okuniyi',
     role: 'Head, Investment Banking',
     image: '/images/adekunle-okuniyi.png',
-  },
-  {
-    name: 'Eniola Oyebode',
-    role: 'Head, Energy & Infrastructure',
-    image: '/images/img_ellipse_3_108x108.jpg',
   },
   {
     name: 'Shukurat Azeez',
@@ -89,7 +77,6 @@ const team: TeamMember[] = [
     role: 'Head, Securities & Trading',
     image: '/images/aishat-iyowun.png',
   },
-  { name: 'Faith Adeniji', role: 'Head, Program & Event', image: '/images/img_ellipse_4_1.jpg' },
 ];
 
 const TeamCard: React.FC<{ member: TeamMember }> = ({ member }) => (

@@ -71,7 +71,7 @@ const FooterSection: React.FC = () => {
             <h3>Quick links</h3>
             <a href="#about">About us</a>
             <a href="#mission">Our Mission</a>
-            <a href="#team">Our Structure</a>
+            <a href="/structure">Our Structure</a>
             <a href="#join">Join Us</a>
           </div>
           <div className="footer-column">
