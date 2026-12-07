@@ -59,6 +59,11 @@ const team: TeamMember[] = [
     role: 'Head, Corporate Strategy & Branding',
     image: '/images/roqeeb-sorunke.png',
   },
+  {
+    name: 'Aishat Iyowun',
+    role: 'Head, Securities & Trading',
+    image: '/images/aishat-iyowun.png',
+  },
   { name: 'Faith Adeniji', role: 'Head, Program & Event', image: '/images/img_ellipse_4_1.jpg' },
 ];
 
