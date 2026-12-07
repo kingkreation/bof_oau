@@ -2,6 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import Header from '../../components/common/Header';
 import HeroSection from './HeroSection';
+import AlumniTestimony from '../../components/common/AlumniTestimony';
 import AboutSection from './AboutSection';
 import EvolutionSection from './EvolutionSection';
 import VisionMissionSection from './VisionMissionSection';
@@ -43,6 +44,7 @@ const Home: React.FC = () => {
         <AchievementsSection />
         <TeamSection />
         <FacultySection />
+        <AlumniTestimony />
         <FAQSection />
         <EventsSection />
         <VisitsSection />

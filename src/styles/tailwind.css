@@ -300,6 +300,71 @@
   .structure-card h3 { margin-top: 10px; font-size: 1.14rem; }
   .program-card p,
   .structure-card p { margin-top: 10px; font-size: 0.8rem; line-height: 1.6; }
+  .structure-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 22px; }
+  .structure-tag {
+    padding: 6px 9px;
+    border: 1px solid rgba(0, 113, 58, 0.14);
+    border-radius: 999px;
+    background: rgba(0, 113, 58, 0.06);
+    color: var(--brand-primary);
+    font-size: 0.6rem;
+    line-height: 1.2;
+  }
+  .subsidiary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 55px;
+  }
+  .subsidiary-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 390px;
+    padding: 25px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+  }
+  .subsidiary-card__number {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 42px;
+    height: 42px;
+    padding: 0 7px;
+    border-radius: 12px;
+    background: var(--brand-primary);
+    color: var(--white);
+  }
+  .subsidiary-card__number span { font-size: 0.62rem; font-weight: 750; }
+  .subsidiary-card h3 { margin-top: 25px; font-size: 1.12rem; }
+  .subsidiary-card p { margin-top: 10px; font-size: 0.8rem; line-height: 1.65; }
+  .subsidiary-card__subtitle { color: var(--text-muted); font-style: italic; }
+  .subsidiary-card ul { display: grid; gap: 7px; margin-top: auto; padding-top: 20px; color: var(--text-muted); font-size: 0.72rem; }
+  .subsidiary-card li { position: relative; padding-left: 15px; }
+  .subsidiary-card li::before { content: '•'; position: absolute; left: 0; color: var(--brand-primary); }
+  .structure-partnership {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 70px;
+  }
+  .structure-partnership__logos { display: grid; gap: 25px; }
+  .structure-partnership__badge {
+    width: fit-content;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: var(--brand-accent);
+    color: var(--brand-primary);
+    font-size: 0.68rem;
+    font-weight: 750;
+  }
+  .structure-partnership__marks { display: flex; align-items: center; gap: 24px; }
+  .structure-partnership__marks img { width: 96px; height: 96px; object-fit: contain; }
+  .structure-partnership__marks span { color: var(--brand-primary); font-size: 2rem; font-weight: 300; }
+  .structure-partnership__copy h2 { margin-top: 16px; }
+  .structure-partnership__copy p { max-width: 580px; margin-top: 18px; font-size: 0.92rem; line-height: 1.75; }
   .about-belief { padding-block: 96px; }
   .belief-layout {
     display: grid;
@@ -2610,6 +2675,15 @@
   }
   .evolution-card > strong {
     font-size: 2rem;
+  }
+  .structure-grid,
+  .subsidiary-grid {
+    grid-template-columns: 1fr;
+    margin-top: 38px;
+  }
+  .structure-partnership {
+    grid-template-columns: 1fr;
+    gap: 35px;
   }
   .stat-strip {
     grid-template-columns: repeat(2, 1fr);
