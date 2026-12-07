@@ -50,6 +50,21 @@ const team: TeamMember[] = [
     image: '/images/enoch-eyiaro.png',
   },
   {
+    name: 'Adekiitan Adelowo',
+    role: 'Head, Research',
+    image: '/images/adekiitan-adelowo.png',
+  },
+  {
+    name: 'Samuel Adewoyin',
+    role: 'Head of Energy & Infrastructure',
+    image: '/images/samuel-adewoyin.png',
+  },
+  {
+    name: 'Teminioluwa Adekoya',
+    role: 'Head, Financial Technology',
+    image: '/images/teminioluwa-adekoya.png',
+  },
+  {
     name: 'Simeon Olalude',
     role: 'Head, Alternative Investments',
     image: '/images/simeon-olalude.png',
